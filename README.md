@@ -50,10 +50,10 @@ The results also document limitations: estimating a criterion over the broad cal
 │   ├── floor_sensitivity.py       # Overlap-floor sensitivity study
 │   ├── summarize.py / figures.py # Summary tables and plots
 │   ├── calibration*.json         # Original fitted and checked parameters
-│   ├── checkpoints/              # Exact baseline kernel, losslessly compressed
+│   ├── checkpoints/              # Four exact kernels, losslessly compressed
 │   ├── results/                  # All 38 archived main-study CSV files
 │   ├── figures/                  # Four original plots
-│   ├── legacy_results/           # Two retained files for the six-step comparison
+│   ├── legacy_results/           # All 13 retained files for the six-step comparison
 │   └── raw/                      # Instructions only; raw data not redistributed
 ├── docs/                         # Data dictionary, provenance, table map, original inventories
 ├── scripts/                      # Verification, setup and isolated reruns
@@ -78,6 +78,8 @@ python -m pip install -r requirements.txt
 ```bash
 python scripts/check_repository.py
 python scripts/check_repository.py --models
+python scripts/check_inventory.py
+python scripts/check_notebooks.py
 jupyter lab
 ```
 
@@ -92,7 +94,7 @@ python scripts/run_study.py 1 --output runs/part1
 python scripts/run_study.py all --output runs/full
 ```
 
-By default, the runner uses the original primary and population-pilot repetition counts. Choose a new output directory for each run. A reduced-repetition experiment can be requested with `--reps 2 --reference-reps 2`, but its results are only suitable for debugging. Setting `RECOMPUTE = True` in a notebook also invokes an isolated rerun of its corresponding part. For a single-part rerun, cross-part summary tables use archived inputs for the other parts; the runner records this explicitly in `rerun_metadata.json`. Supplementary diagnostic tables are copied, not recalculated, by the primary runner. Part I can rebuild the missing low-price-scale kernel using the unchanged original code. Full reruns are computationally expensive.
+By default, the runner uses the original primary and population-pilot repetition counts. Choose a new output directory for each run. A reduced-repetition experiment can be requested with `--reps 2 --reference-reps 2`, but its results are only suitable for debugging. Setting `RECOMPUTE = True` in a notebook also invokes an isolated rerun of its corresponding part. For a single-part rerun, cross-part summary tables use archived inputs for the other parts; the runner records this explicitly in `rerun_metadata.json`. Supplementary diagnostic tables are copied, not recalculated, by the primary runner. The isolated runner verifies and unpacks all four kernels in the new directory. The original run_all.py and run_part.py write in place. Use scripts/run_study.py to protect the archive. Full reruns are computationally expensive.
 
 For a focused smoke test:
 
@@ -102,7 +104,16 @@ python -m unittest discover -s tests -v
 
 ## Data availability and limitations
 
-The supplied notebooks included the common source code, the baseline model checkpoint, all main-study CSVs, the four figures and two legacy comparison files. All 59 embedded artifacts are retained byte-for-byte (the checkpoint is stored compressed). The original broader export inventories are included for transparency; they refer to files that were not present in the supplied notebook bundle, including the six raw LOBSTER CSVs, three alternative kernel checkpoints, most of the older six-step comparison archive, and two original runner scripts. The new isolated runner replaces the missing runners for the primary studies; it is packaging code, not original thesis source. The raw sample download URLs, exact dates and SHA-256 hashes are in [DATA_PROVENANCE.json](docs/DATA_PROVENANCE.json). Do not redistribute third-party market data without appropriate permission.
+The retained-data inventory has 89 entries. This repository provides 80, including all 38 main-study CSVs, all four plots, four compressed kernels, all 13 legacy files and both historical runners. The October review package supplied the items missing from the notebook bundle. The baseline uses the archived calibration and needs no raw files.
+
+The other nine entries are six LOBSTER CSVs and three provider README copies. They were verified privately and excluded from distribution. If you have the original review ZIP and permission to use the data, keep it outside this repository and run the following in a private checkout.
+
+```bash
+python scripts/check_inventory.py --review /path/to/Market_Execution_Complete_Review_Package.zip
+python scripts/check_calibration.py
+```
+
+The first command restores and checks the raw files. The second compares 12 calibration fields per asset and writes to review_validation/. See [data provenance](docs/DATA_PROVENANCE.json) for the sample sources. Keep private data outside public uploads. To unpack all four kernels for independent analysis, use `python scripts/check_inventory.py --unpack`.
 
 Historical scope is a single trading date; Monte Carlo uncertainty is conditional on the frozen simulator, not across independent historical days. Actual fills, market impact and execution performance were not validated using realized trades by the hypothetical policy. The earlier six-decision, 30-second experiment is distinct from the main 96-decision study. See [reproducibility notes](docs/REPRODUCIBILITY.md) and [table and figure map](docs/TABLE_AND_FIGURE_MAP.csv).
 
