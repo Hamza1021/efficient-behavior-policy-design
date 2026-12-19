@@ -1,0 +1,8 @@
+check,absolute_error,passed
+empirical objective equals original g formula,2.220446049250313e-16,True
+empirical analytic gradient finite difference,9.83290532330372e-12,True
+Hanna gradient exact expectation finite difference,7.518392158845089e-12,True
+reference second moment identity,0.0,True
+native fast variance equals independent recursion,0.0,True
+common policy family identical,1.1102230246251565e-16,True
+optimizer at least as good as initialization grid,0.0,True

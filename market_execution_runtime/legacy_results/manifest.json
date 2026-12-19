@@ -1,0 +1,44 @@
+{
+  "config": {
+    "master_seed": 711234,
+    "H": 6,
+    "duration_seconds": 5.0,
+    "m": 320,
+    "B": 640,
+    "total_budgets": [
+      1760,
+      6000,
+      12000
+    ],
+    "alphas": [
+      0.01,
+      0.03,
+      0.1
+    ],
+    "primary_alpha": 0.1,
+    "batch": 80,
+    "repetitions": 400,
+    "sensitivity_repetitions": 100,
+    "kernel_seeds": 2,
+    "kernel_draws": 4096,
+    "saved_trace_repetitions": 12,
+    "raw_dir": null,
+    "require_multiple_dates": false
+  },
+  "historical_dates": [
+    "2012-06-21"
+  ],
+  "distinct_date_count": 1,
+  "independent_date_comparison_run": false,
+  "calibration_uncertainty_in_intervals": false,
+  "policy_class": "theta in [-1,1]^2; mu=0.25*pi+0.75*softmax(log pi+theta*f)",
+  "native_Hanna": true,
+  "Hanna_fixed_independent_pilot": true,
+  "Hanna_uses_all_postpilot_trajectories": true,
+  "common_final_data_rule": false,
+  "learning_allocation_equal_only_at_checkpoint_B": true,
+  "continuous_optimization": "multistart L-BFGS-B; approximate, with conservative sample Lipschitz certificate",
+  "eta_assumed_zero": false,
+  "elapsed_seconds": 442.4951570034027,
+  "python": "3.12.14"
+}
