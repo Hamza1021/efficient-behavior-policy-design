@@ -1,0 +1,79 @@
+{
+  "historical_scope": "One trading day, 21 June 2012; three stocks; five book levels supplied, best bid/ask used.",
+  "calibration_split": "First 70% of observed clock time for calibration; final 30% for intraday holdout diagnostics.",
+  "execution_trajectories": "Simulated, not historical execution records. Individual simulated trajectory arrays were not retained; seeds and generators reproduce them.",
+  "files": [
+    {
+      "stock": "AAPL",
+      "date": "2012-06-21",
+      "kind": "message",
+      "relative_path": "market_execution_runtime/raw/AAPL/AAPL_2012-06-21_34200000_57600000_message_5.csv",
+      "rows": 301587,
+      "columns": 6,
+      "size_bytes": 12495010,
+      "sha256": "8ca6fcbbf439c973d8ef74cb096a3aa340f66db816feea3ef09dcb7522bb625d",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_5.zip",
+      "original_archive_sha256": "46419dd0d6106be5fcf43600ccd08b2baa5d4cfb76284f1c58773537a3adac50"
+    },
+    {
+      "stock": "AAPL",
+      "date": "2012-06-21",
+      "kind": "orderbook",
+      "relative_path": "market_execution_runtime/raw/AAPL/AAPL_2012-06-21_34200000_57600000_orderbook_5.csv",
+      "rows": 301587,
+      "columns": 20,
+      "size_bytes": 35129588,
+      "sha256": "9a93bc2d754b5f7e02dd44cb112a19f86534212875e3b85b38ff99f6620b1f66",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AAPL_2012-06-21_5.zip",
+      "original_archive_sha256": "46419dd0d6106be5fcf43600ccd08b2baa5d4cfb76284f1c58773537a3adac50"
+    },
+    {
+      "stock": "AMZN",
+      "date": "2012-06-21",
+      "kind": "message",
+      "relative_path": "market_execution_runtime/raw/AMZN/AMZN_2012-06-21_34200000_57600000_message_5.csv",
+      "rows": 155935,
+      "columns": 6,
+      "size_bytes": 6463355,
+      "sha256": "be35922a0a6e677d153b5e47dd63c0107a32ae35e3a15003eed089e19f0a882e",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AMZN_2012-06-21_5.zip",
+      "original_archive_sha256": "23290152d0a588359ac59a969d385748112de5733065c81f5ba3ae9d770f74db"
+    },
+    {
+      "stock": "AMZN",
+      "date": "2012-06-21",
+      "kind": "orderbook",
+      "relative_path": "market_execution_runtime/raw/AMZN/AMZN_2012-06-21_34200000_57600000_orderbook_5.csv",
+      "rows": 155935,
+      "columns": 20,
+      "size_bytes": 18044120,
+      "sha256": "e2d3408318ae76200eba27cb9b7cb326aeb73e933d45af261b7db6886051caae",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_AMZN_2012-06-21_5.zip",
+      "original_archive_sha256": "23290152d0a588359ac59a969d385748112de5733065c81f5ba3ae9d770f74db"
+    },
+    {
+      "stock": "MSFT",
+      "date": "2012-06-21",
+      "kind": "message",
+      "relative_path": "market_execution_runtime/raw/MSFT/MSFT_2012-06-21_34200000_57600000_message_5.csv",
+      "rows": 595800,
+      "columns": 6,
+      "size_bytes": 24576531,
+      "sha256": "cf720eaed847d59b79ab3c34b22de366c6c70c7d4ac4239fa787aacaa6a12c59",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_MSFT_2012-06-21_5.zip",
+      "original_archive_sha256": "94e65c07786b8d54712fe9a12aee29d51f418d402e96b6e21b4af1d0bd44131d"
+    },
+    {
+      "stock": "MSFT",
+      "date": "2012-06-21",
+      "kind": "orderbook",
+      "relative_path": "market_execution_runtime/raw/MSFT/MSFT_2012-06-21_34200000_57600000_orderbook_5.csv",
+      "rows": 595800,
+      "columns": 20,
+      "size_bytes": 76571830,
+      "sha256": "95d472fffeb1bb033ac1eedbeec8e409e73041d98f0605ac112c5e1d66dad5a8",
+      "source_archive_url": "https://php.lobsterdata.com/info/sample/LOBSTER_SampleFile_MSFT_2012-06-21_5.zip",
+      "original_archive_sha256": "94e65c07786b8d54712fe9a12aee29d51f418d402e96b6e21b4af1d0bd44131d"
+    }
+  ]
+}
