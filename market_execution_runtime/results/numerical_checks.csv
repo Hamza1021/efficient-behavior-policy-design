@@ -1,0 +1,68 @@
+check,absolute_error,passed,relative_error
+empirical objective equals original g formula,2.220446049250313e-16,True,
+empirical analytic gradient finite difference,9.83290532330372e-12,True,
+Hanna gradient exact expectation finite difference,7.518392158845089e-12,True,
+reference second moment identity,0.0,True,
+native fast variance equals independent recursion,0.0,True,
+common policy family identical,1.1102230246251565e-16,True,
+optimizer at least as good as initialization grid,0.0,True,
+Specified k0 forward reference identity,0.0,True,0.0
+Specified k0 unbiased fitted,5.551115123125783e-17,True,2.7424225476831446e-17
+Specified k0 independent variance,2.220446049250313e-16,True,1.0969690190732579e-16
+Specified k0 exact decomposition,5.273559366969494e-16,True,2.6053014202989874e-16
+Specified k12 forward reference identity,4.440892098500626e-16,True,2.164714587255856e-16
+Specified k12 unbiased fitted,5.551115123125783e-17,True,2.70589323406982e-17
+Specified k12 independent variance,0.0,True,0.0
+Specified k12 exact decomposition,1.3877787807814457e-17,True,6.76473308517455e-18
+Specified k24 forward reference identity,2.6645352591003757e-15,True,3.2424808298125095e-16
+Specified k24 unbiased fitted,5.551115123125783e-17,True,6.755168395442728e-18
+Specified k24 independent variance,1.7763568394002505e-15,True,2.161653886541673e-16
+Specified k24 exact decomposition,2.4424906541753444e-15,True,2.9722740939948e-16
+Specified fast objective equals original,2.220446049250313e-16,True,
+Specified fast objective gradient,1.6443929551357428e-11,True,
+Specified short tail criterion,7.105427357601002e-15,True,
+AAPL k0 forward reference identity,4.440892098500626e-16,True,3.1654440911635263e-16
+AAPL k0 unbiased fitted,2.220446049250313e-16,True,1.5827220455817632e-16
+AAPL k0 independent variance,4.440892098500626e-16,True,3.1654440911635263e-16
+AAPL k0 exact decomposition,1.734723475976807e-16,True,1.2365015981107525e-16
+AAPL k12 forward reference identity,4.440892098500626e-16,True,3.0577850085069546e-16
+AAPL k12 unbiased fitted,2.220446049250313e-16,True,1.5288925042534773e-16
+AAPL k12 independent variance,4.440892098500626e-16,True,3.0577850085069546e-16
+AAPL k12 exact decomposition,4.0245584642661925e-16,True,2.7711176639594273e-16
+AAPL k24 forward reference identity,2.1316282072803006e-14,True,6.117631923736294e-16
+AAPL k24 unbiased fitted,2.220446049250313e-16,True,6.372533253891973e-18
+AAPL k24 independent variance,7.105427357601002e-15,True,2.0392106412454315e-16
+AAPL k24 exact decomposition,3.552713678800501e-15,True,1.0196053206227157e-16
+AAPL fast objective equals original,0.0,True,
+AAPL fast objective gradient,7.702605220316627e-11,True,
+AAPL short tail criterion,3.552713678800501e-15,True,
+AMZN k0 forward reference identity,0.0,True,0.0
+AMZN k0 unbiased fitted,0.0,True,0.0
+AMZN k0 independent variance,0.0,True,0.0
+AMZN k0 exact decomposition,5.551115123125783e-17,True,2.0732259936167677e-17
+AMZN k12 forward reference identity,5.329070518200751e-15,True,1.7032958002772206e-15
+AMZN k12 unbiased fitted,0.0,True,0.0
+AMZN k12 independent variance,0.0,True,0.0
+AMZN k12 exact decomposition,3.774758283725532e-15,True,1.2065011918630313e-15
+AMZN k24 forward reference identity,1.1368683772161603e-13,True,1.865242648285605e-16
+AMZN k24 unbiased fitted,0.0,True,0.0
+AMZN k24 independent variance,1.1368683772161603e-13,True,1.865242648285605e-16
+AMZN k24 exact decomposition,0.0,True,0.0
+AMZN fast objective equals original,1.7763568394002505e-15,True,
+AMZN fast objective gradient,1.2789652670264218e-10,True,
+AMZN short tail criterion,1.4210854715202004e-14,True,
+MSFT k0 forward reference identity,1.7763568394002505e-15,True,8.984478528224237e-16
+MSFT k0 unbiased fitted,2.220446049250313e-16,True,1.1230598160280296e-16
+MSFT k0 independent variance,0.0,True,0.0
+MSFT k0 exact decomposition,2.7755575615628914e-17,True,1.403824770035037e-17
+MSFT k12 forward reference identity,4.440892098500626e-16,True,2.0334437408607508e-16
+MSFT k12 unbiased fitted,2.220446049250313e-16,True,1.0167218704303754e-16
+MSFT k12 independent variance,4.440892098500626e-16,True,2.0334437408607508e-16
+MSFT k12 exact decomposition,5.551115123125783e-16,True,2.541804676075938e-16
+MSFT k24 forward reference identity,1.430511474609375e-06,True,1.4797211709169462e-15
+MSFT k24 unbiased fitted,2.220446049250313e-16,True,2.2968295510190014e-25
+MSFT k24 independent variance,9.5367431640625e-07,True,9.864807806112975e-16
+MSFT k24 exact decomposition,1.5497207641601562e-06,True,1.6030312684933584e-15
+MSFT fast objective equals original,0.0,True,
+MSFT fast objective gradient,3.022671002383959e-11,True,
+MSFT short tail criterion,2.1316282072803006e-14,True,
